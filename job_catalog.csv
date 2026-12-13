@@ -1,0 +1,99 @@
+﻿service_type,service_label_ar,job_subcategory,job_subcategory_ar,min_duration_minutes,typical_duration_minutes,max_duration_minutes,estimate_basis,source_note
+plumbing,سباكة,leaking_faucet,إصلاح تسريب حنفية,30,45,60,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,replace_faucet,تغيير حنفية,60,90,120,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,unclog_sink,تسليك حوض أو صرف,30,60,90,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,unclog_toilet,تسليك قاعدة حمام,15,35,60,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,replace_toilet,تركيب أو تغيير قاعدة حمام,120,180,240,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,repair_running_toilet,إصلاح سيفون لا يتوقف,30,60,90,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,leaking_pipe,إصلاح تسريب ماسورة ظاهرة,60,120,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,replace_showerhead,تغيير سماعة دش,15,20,30,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,low_water_pressure,تشخيص ضعف ضغط المياه,60,120,240,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+plumbing,سباكة,install_sink,تركيب حوض,90,150,240,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,replace_outlet,تغيير بريزة,20,40,60,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,replace_switch,تغيير مفتاح كهرباء,20,30,45,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,install_light,تركيب نجفة أو وحدة إضاءة,30,60,90,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,install_ceiling_fan,تركيب مروحة سقف,90,135,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,breaker_repair,تغيير قاطع كهرباء,60,90,120,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,dead_outlet_diagnosis,كشف عطل بريزة أو دائرة,60,120,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,add_outlet,تركيب بريزة جديدة,120,180,240,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,short_circuit,تشخيص وإصلاح قفلة كهرباء,60,120,240,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+electrical,كهرباء,replace_panel,تغيير لوحة كهرباء,360,480,600,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+ac_repair,تكييفات,ac_cleaning,تنظيف تكييف سبليت,60,90,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+ac_repair,تكييفات,ac_drain_block,تسليك صرف التكييف,30,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+ac_repair,تكييفات,ac_capacitor,تغيير كابستور,30,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+ac_repair,تكييفات,ac_thermostat,تغيير حساس أو ترموستات,45,75,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+ac_repair,تكييفات,ac_leak_diagnosis,كشف تسريب فريون,60,120,180,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+ac_repair,تكييفات,ac_refrigerant_charge,شحن فريون بعد الكشف والإصلاح,60,90,150,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+ac_repair,تكييفات,ac_weak_cooling,تشخيص ضعف التبريد,45,90,150,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+ac_repair,تكييفات,ac_installation,فك وتركيب تكييف سبليت,120,180,300,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+appliance_repair,أجهزة منزلية,washer_drain,إصلاح مشكلة صرف الغسالة,60,120,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+appliance_repair,أجهزة منزلية,washer_belt,تغيير سير الغسالة,60,90,120,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+appliance_repair,أجهزة منزلية,fridge_gasket,تغيير كاوتش باب الثلاجة,30,45,60,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+appliance_repair,أجهزة منزلية,fridge_fan_thermostat,تغيير مروحة أو ترموستات الثلاجة,60,120,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+appliance_repair,أجهزة منزلية,oven_heater,تغيير سخان فرن,30,60,90,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+appliance_repair,أجهزة منزلية,dishwasher_block,إصلاح انسداد صرف غسالة الأطباق,60,90,120,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+appliance_repair,أجهزة منزلية,appliance_diagnosis,كشف عطل جهاز منزلي,30,60,90,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+appliance_repair,أجهزة منزلية,microwave_install,تركيب ميكروويف,60,90,120,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+carpentry,نجارة,door_adjust,ضبط باب بيحك أو لا يغلق,30,60,90,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+carpentry,نجارة,replace_door_handle,تغيير مقبض باب,20,30,45,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+carpentry,نجارة,door_slab,تغيير ضلفة باب داخلية,120,180,240,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+carpentry,نجارة,cabinet_hinge,ضبط أو تغيير مفصلات دولاب,20,40,60,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+carpentry,نجارة,shelf_install,تركيب رف حائط,30,60,90,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+carpentry,نجارة,cabinet_repair,إصلاح درج أو ضلفة دولاب,45,90,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+carpentry,نجارة,wood_cut_fit,قص وتركيب قطعة خشب بسيطة,60,120,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+cleaning,تنظيف,small_apartment,تنظيف شقة صغيرة,120,180,240,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+cleaning,تنظيف,medium_apartment,تنظيف شقة متوسطة,180,240,360,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+cleaning,تنظيف,large_apartment,تنظيف شقة كبيرة,240,360,480,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+cleaning,تنظيف,kitchen_deep_clean,تنظيف عميق للمطبخ,90,150,240,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+cleaning,تنظيف,bathroom_clean,تنظيف حمام,45,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+cleaning,تنظيف,windows_clean,تنظيف شبابيك,60,120,180,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+cleaning,تنظيف,post_maintenance_clean,تنظيف بعد أعمال صيانة,90,180,300,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+delivery,توصيل وطلبات,nearby_delivery,توصيل داخل نفس المنطقة,20,35,60,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+delivery,توصيل وطلبات,same_city_delivery,توصيل داخل المدينة,30,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+delivery,توصيل وطلبات,multi_stop_delivery,توصيل لأكثر من عنوان,60,90,150,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+delivery,توصيل وطلبات,document_delivery,توصيل مستندات أو غرض صغير,20,40,60,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+delivery,توصيل وطلبات,large_item_delivery,توصيل غرض كبير,45,75,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_assembly,فك وتركيب عفش,chair_table_assembly,تركيب كرسي أو ترابيزة صغيرة,30,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_assembly,فك وتركيب عفش,bed_assembly,تركيب سرير,60,90,150,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_assembly,فك وتركيب عفش,wardrobe_assembly,تركيب دولاب,120,180,300,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_assembly,فك وتركيب عفش,desk_assembly,تركيب مكتب,45,75,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_assembly,فك وتركيب عفش,disassemble_furniture,فك قطعة أثاث,30,60,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_assembly,فك وتركيب عفش,full_room_assembly,تركيب أثاث غرفة كاملة,240,360,480,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_moving,نقل عفش,single_item_move,نقل قطعة أثاث واحدة,30,60,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_moving,نقل عفش,small_room_move,نقل محتويات غرفة صغيرة,90,150,240,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_moving,نقل عفش,apartment_move_small,نقل شقة صغيرة,240,360,480,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_moving,نقل عفش,apartment_move_medium,نقل شقة متوسطة,360,480,600,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_moving,نقل عفش,loading_unloading,تحميل أو تنزيل عفش,60,120,180,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+furniture_moving,نقل عفش,furniture_reposition,تحريك أثاث داخل المنزل,30,60,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+locksmith,مفاتيح وكوالين,replace_lock,تغيير كالون باب,30,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+locksmith,مفاتيح وكوالين,lock_repair,إصلاح كالون,30,60,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+locksmith,مفاتيح وكوالين,duplicate_key,نسخ مفتاح عادي,10,15,30,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+locksmith,مفاتيح وكوالين,door_opening,فتح باب مغلق دون تلف,15,30,60,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+locksmith,مفاتيح وكوالين,install_deadbolt,تركيب ترباس أمان,30,45,60,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+locksmith,مفاتيح وكوالين,lock_cylinder,تغيير قلب كالون,20,40,60,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+painting,نقاشة ودهانات,paint_one_wall,دهان حائط واحد,60,90,120,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+painting,نقاشة ودهانات,paint_small_room,دهان غرفة صغيرة,240,360,480,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+painting,نقاشة ودهانات,paint_bedroom,دهان غرفة نوم متوسطة,360,480,600,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+painting,نقاشة ودهانات,paint_ceiling,دهان سقف غرفة,180,240,360,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+painting,نقاشة ودهانات,wall_crack_repair,معالجة شروخ بسيطة,60,120,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+painting,نقاشة ودهانات,wall_patch,ترميم جزء صغير من الحائط,60,90,120,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+painting,نقاشة ودهانات,trim_touchup,تجديد دهان أبواب أو حلق,60,120,180,benchmark,Benchmark adapted from published home-repair duration guide; not Egypt-specific.
+pest_control,مكافحة حشرات,small_apartment_pest,رش شقة صغيرة,30,45,60,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+pest_control,مكافحة حشرات,medium_apartment_pest,رش شقة متوسطة,45,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+pest_control,مكافحة حشرات,large_apartment_pest,رش شقة كبيرة,60,90,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+pest_control,مكافحة حشرات,cockroach_treatment,مكافحة صراصير,30,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+pest_control,مكافحة حشرات,ant_treatment,مكافحة نمل,30,45,75,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+pest_control,مكافحة حشرات,rodent_inspection,فحص ومكافحة قوارض,45,90,150,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+pest_control,مكافحة حشرات,bedbug_treatment,مكافحة بق الفراش,60,120,180,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+roof_leak_repair,عزل وتسريب أسطح,small_roof_leak,إصلاح تسريب بسيط بالسطح,120,180,300,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+roof_leak_repair,عزل وتسريب أسطح,roof_seal_joints,إعادة عزل فواصل وشروخ,120,210,300,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+roof_leak_repair,عزل وتسريب أسطح,gutter_clean,تنظيف مزراب أو مصرف سطح,60,120,180,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+roof_leak_repair,عزل وتسريب أسطح,gutter_repair,إصلاح جزء من مزراب,60,120,180,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+roof_leak_repair,عزل وتسريب أسطح,roof_inspection,كشف مصدر تسريب,45,90,150,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+roof_leak_repair,عزل وتسريب أسطح,small_waterproof_area,عزل مساحة صغيرة,180,300,480,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+satellite_installation,تركيب دش وستالايت,dish_installation,تركيب طبق دش جديد,60,90,150,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+satellite_installation,تركيب دش وستالايت,receiver_setup,تركيب وضبط رسيفر,20,40,60,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+satellite_installation,تركيب دش وستالايت,signal_repair,إصلاح ضعف أو انقطاع الإشارة,30,60,90,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+satellite_installation,تركيب دش وستالايت,cable_replacement,تغيير كابل دش,30,60,120,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+satellite_installation,تركيب دش وستالايت,dish_reposition,ضبط اتجاه الطبق,20,45,75,provisional,Preliminary planning estimate; validate against completed San3a jobs.
+satellite_installation,تركيب دش وستالايت,multi_room_setup,توصيل دش لأكثر من غرفة,90,150,240,provisional,Preliminary planning estimate; validate against completed San3a jobs.

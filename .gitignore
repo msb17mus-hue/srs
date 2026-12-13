@@ -1,0 +1,33 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Platform generated
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+*.xcworkspace/
+!default.xcworkspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.apk
+
+# Python / AI / Backend local envs & secrets
+__pycache__/
+*.pyc
+ai_service/.venv/
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/storage/
